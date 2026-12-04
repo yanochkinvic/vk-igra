@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Новогодняя викторина VK Игра.">
+  <meta name="theme-color" content="#0d2118">
+  <title>VK Игра</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="decorations" aria-hidden="true">
+        <span class="ornament gold"></span>
+        <span class="ornament green"></span>
+        <span class="ornament red"></span>
+        <span class="ornament small"></span>
+        <span class="sparkle sparkle-left">✦</span>
+        <span class="sparkle sparkle-right">✧</span>
+        <span class="sparkle sparkle-upper">✦</span>
+      </div>
+      <h1 id="title" tabindex="-1"><span>VK</span> <em>Игра</em></h1>
+    </header>
+
+    <div id="board" class="board" role="region" aria-label="Игровое поле"></div>
+  </main>
+
+  <dialog id="question-dialog" aria-labelledby="question-text">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <span id="question-meta" class="eyebrow"></span>
+        <button type="button" id="close-question" class="close" aria-label="Закрыть вопрос">×</button>
+      </div>
+      <h2 id="question-text"></h2>
+      <div id="answer" class="answer" hidden>
+        <span class="eyebrow">Правильный ответ</span>
+        <p id="answer-text"></p>
+      </div>
+      <button type="button" id="question-action" class="primary">Показать ответ</button>
+    </div>
+  </dialog>
+</body>
+</html>
